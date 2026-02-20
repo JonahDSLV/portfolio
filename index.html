@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP – Intégration d'un flux RSS</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+
+    <div class="search-container">
+        <input type="text" id="search-box" class="search-box" placeholder="Rechercher..." />
+        <table class="search-results" id="results-table">
+            <tbody>
+            <!-- Les résultats de la recherche apparaîtront ici -->
+            </tbody>
+        </table>
+    </div>
+
+    <div class="container py-4">
+        <h1 class="mb-4 text-center">Les dernières news sur l'astronomie !</h1>
+
+        <!-- Zone où les articles RSS seront affichés -->
+        <div id="rss-container" class="row g-3"></div>
+    </div>
+    
+    <canvas id="backgroundCanvas"></canvas>
+    <canvas id="starsCanvas"></canvas>
+    <canvas id="milkyWayCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
